@@ -27,3 +27,7 @@ Run the tests with Python 3.9 or later from this directory. They execute the not
 ```sh
 python3 -m unittest -v test_notebook
 ```
+
+## Troubleshooting
+
+If the label changes but the percentage stays the same, compare the selected industry and counts with the saved snapshot. [Notebook discussions](https://github.com/timkeeeeeen/jupyter-stale-results/discussions) include a worked example and a place to ask about your run.
